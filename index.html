@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funções e métodos de document</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="funcoes.js" defer></script>
+</head>
+<body>
+  <main class="container">
+
+    <section class="bloco">
+      <h2>1. Alterar o título</h2>
+      <h1 id="titulo">Título original da página</h1>
+      <label for="novo-titulo">Novo título</label>
+      <div class="linha">
+        <input type="text" id="novo-titulo" placeholder="Digite o novo título">
+        <button type="button" id="btn-titulo">Alterar título</button>
+      </div>
+      <p class="resultado" id="resultado-titulo" aria-live="polite"></p>
+    </section>
+
+    <section class="bloco">
+      <h2>2. Atualizar um aviso</h2>
+      <p class="aviso">Aviso: as aulas começam às 19h.</p>
+      <label for="nova-mensagem">Nova mensagem do aviso</label>
+      <div class="linha">
+        <input type="text" id="nova-mensagem" placeholder="Digite a mensagem">
+        <button type="button" id="btn-aviso">Atualizar aviso</button>
+      </div>
+      <p class="resultado" id="resultado-aviso" aria-live="polite"></p>
+    </section>
+
+    <section class="bloco">
+      <h2>3. Destacar vários elementos</h2>
+      <p class="destaque">HTML define a estrutura da página.</p>
+      <p class="destaque">CSS cuida da aparência dos elementos.</p>
+      <p class="destaque">JavaScript adiciona comportamento à página.</p>
+      <p class="destaque">O DOM representa a página como uma árvore de elementos.</p>
+      <div class="linha">
+        <button type="button" id="btn-destacar">Destacar parágrafos</button>
+        <button type="button" id="btn-restaurar" class="secundario">Restaurar parágrafos</button>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>4. Contar elementos por tag</h2>
+      <ul>
+        <li>Arroz</li>
+        <li>Feijão</li>
+        <li>Macarrão</li>
+        <li>Café</li>
+        <li>Leite</li>
+      </ul>
+      <button type="button" id="btn-itens">Contar itens</button>
+      <p class="resultado" id="resultado-itens" aria-live="polite"></p>
+    </section>
+
+    <section class="bloco">
+      <h2>5. Contar elementos por classe</h2>
+      <div class="cards">
+        <article class="card-curso">
+          <h3>Engenharia de Software</h3>
+          <p>Bacharelado · 4 anos</p>
+        </article>
+        <article class="card-curso">
+          <h3>Análise e Desenvolvimento de Sistemas</h3>
+          <p>Tecnólogo · 3 anos</p>
+        </article>
+        <article class="card-curso">
+          <h3>Ciência da Computação</h3>
+          <p>Bacharelado · 4 anos</p>
+        </article>
+      </div>
+      <button type="button" id="btn-cards">Contar cartões</button>
+      <p class="resultado" id="resultado-cards" aria-live="polite"></p>
+    </section>
+
+    <section class="bloco">
+      <h2>6. Consultar opções pelo nome</h2>
+      <fieldset>
+        <legend>Escolha o turno</legend>
+        <label class="opcao"><input type="radio" name="turno" value="Manhã"> Manhã</label>
+        <label class="opcao"><input type="radio" name="turno" value="Tarde"> Tarde</label>
+        <label class="opcao"><input type="radio" name="turno" value="Noite"> Noite</label>
+      </fieldset>
+      <button type="button" id="btn-turno">Mostrar turno</button>
+      <p class="resultado" id="resultado-turno" aria-live="polite"></p>
+    </section>
+
+  </main>
+</body>
+</html>

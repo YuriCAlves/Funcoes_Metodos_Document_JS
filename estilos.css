@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #f2f4f7;
+  color: #1f2933;
+}
+
+.container {
+  max-width: 720px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.bloco {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.bloco h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  color: #2563eb;
+}
+
+h1 {
+  font-size: 1.6rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.linha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #cbd2d9;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button.secundario {
+  background: #616e7c;
+}
+
+button.secundario:hover {
+  background: #4b5563;
+}
+
+.aviso {
+  padding: 12px;
+  background: #fff8e1;
+  border-left: 4px solid #f59e0b;
+}
+
+.destaque {
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.realce {
+  background: #fde68a;
+  font-weight: 600;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.card-curso {
+  padding: 14px;
+  border: 1px solid #dbe2ea;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.card-curso h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.card-curso p {
+  margin: 0;
+  color: #616e7c;
+}
+
+fieldset {
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  margin: 0 0 12px;
+}
+
+.opcao {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 400;
+  margin-right: 16px;
+}
+
+.resultado {
+  min-height: 1.2em;
+  margin-bottom: 0;
+  font-weight: 600;
+  color: #1e8e3e;
+}
+
+.resultado.erro {
+  color: #c81e1e;
+}
